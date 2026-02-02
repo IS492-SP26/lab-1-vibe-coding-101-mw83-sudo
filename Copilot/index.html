@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ping-Pong — Copilot</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Ping-Pong</h1>
+      <div class="scoreboard">
+        <div id="leftScore" class="score">0</div>
+        <div class="sep">—</div>
+        <div id="rightScore" class="score">0</div>
+      </div>
+      <canvas id="game" width="900" height="500" aria-label="Ping Pong game"></canvas>
+      <div class="controls">
+        <div>Left paddle: W / S</div>
+        <div>Right paddle: ↑ / ↓</div>
+        <div>Press Space to pause / resume</div>
+      </div>
+      <footer>
+        <small>Made for lab exercise — open <code>Copilot/index.html</code> in your browser to play.</small>
+      </footer>
+    </div>
+    <script src="game.js"></script>
+  </body>
+</html>
